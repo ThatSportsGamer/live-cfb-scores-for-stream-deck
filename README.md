@@ -194,6 +194,8 @@ This plugin is not affiliated with, endorsed by, or sponsored by the NCAA, ESPN,
 
 Created by **T.J. Lauerman aka ThatSportsGamer**
 
+Designed, tested, and maintained by ThatSportsGamer, with AI-assisted development using Anthropic's Claude.
+
 Created with Claude Cowork by Anthropic
 
 Data provided by [ESPN](https://www.espn.com/college-football/)
