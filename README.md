@@ -194,7 +194,7 @@ This plugin is not affiliated with, endorsed by, or sponsored by the NCAA, ESPN,
 
 Created by **T.J. Lauerman aka ThatSportsGamer**
 
-Designed, tested, and maintained by ThatSportsGamer, with AI-assisted development using Anthropic's Claude.
+Designed, tested, and maintained by ThatSportsGamer, with AI-assisted development, listing copy, and images using Anthropic's Claude.
 
 Created with Claude Cowork by Anthropic
 
